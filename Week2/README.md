@@ -22,7 +22,8 @@ In this lab, I implemented a hybrid encryption client-server protocol in Python 
 3. Run the client in Terminal 2: `python sender.py`
 
 ### Output Screenshot
-![Hybrid Encryption Socket Output](./hybrid_encryption_output.png)
+<img width="452" height="262" alt="hybrid_encryption_output" src="https://github.com/user-attachments/assets/e02646bc-cf0a-42aa-bec3-f3948eac3ac2" />
+
 
 * **Client Output (`sender.py`):** Confirmed key encryption and TCP transmission (`Encrypted message sent!`).
 * **Server Output (`receiver.py`):** Accepted connection from `('127.0.0.1', 52313)`, unwrapped the RSA-encrypted AES key, and recovered the plaintext (`Decrypted message: Hello from the secure sender! This is confidential.`).
