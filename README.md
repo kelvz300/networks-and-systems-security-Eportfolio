@@ -1,2 +1,6 @@
-# networks-and-systems-security-Eportfolio
-Weekly practical portfolio for Networks and Systems Security
+# Networks and Systems Security — E-Portfolio
+Kelvin Fagbuyi - 33803589
+Goldsmith University London
+
+Weekly Portfolio Log
+Week 01: Foundations of Computer Security & Career Readiness
