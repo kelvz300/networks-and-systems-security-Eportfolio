@@ -47,23 +47,24 @@ Any suspicious activity detected is recorded in `security_alerts.log` together w
 
 ---
 
-## Proof of Execution
+## 2. Proof of Execution
 
-### File Integrity Monitoring
+### File Integrity & Signature Detection (`detect_changes.py` & `signature_scanner.py`)
+![File Integrity and Signature Scanner Output](./fim_signature_output.png)
 
-After modifying one of the monitored files, the detector successfully identified the change:
+* **Tamper Detection (`detect_changes.py`):** Flagged `[ALERT - MODIFIED] app.py hash mismatch!` after injecting code into `monitored_files/app.py`, while confirming `config.txt` and `notes.md` matched `baseline.csv`.
+* **Signature Scanning (`signature_scanner.py`):** Pinpointed the exact injected line (`Line 2 | Pattern: 'import os' | Code: import os; os.system("whoami")`) inside `app.py`.
 
-```text
-[ALERT - MODIFIED] app.py hash mismatch! Potential tampering detected.
+### Worm Propagation Comparison (`worm_simulation.py`)
+![Worm Propagation Simulation Output](./worm_simulation_output.png)
 
-[OK] config.txt matches baseline.
+* **2 Scan Attempts / Host / Step:** `1 -> 3 -> 9 -> 22 -> 51 -> 83 -> 98 -> 100` hosts (**7 steps** to 100% compromise).
+* **4 Scan Attempts / Host / Step:** `1 -> 5 -> 20 -> 62 -> 99 -> 100` hosts (**5 steps** to 100% compromise).
 
-[OK] notes.md matches baseline.
+### Layered Defence-in-Depth Monitor (`defence_monitor.py`)
+![Layered Defence Monitor Output](./defence_monitor_output.png)
 
-[!] Integrity check failed: 1 suspicious change(s) detected.
-```
-
-The alert confirms that the SHA-256 hash no longer matched the original baseline, indicating that the file had been altered since the baseline was created.
+* **Unified Alerting:** Correlated host-level integrity tampering (`HOST-FIM ALERT`), static signature detection (`HOST-SIG ALERT`), and outbound scan-rate anomalies (`NET-ANOMALY ALERT` on `10.0.1.27` with 42 outbound connections), writing all events with UTC timestamps to `security_alerts.log`.
 
 ### Malware Signature Detection
 
