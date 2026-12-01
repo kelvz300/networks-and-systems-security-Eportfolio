@@ -8,4 +8,5 @@ Weekly Portfolio Log
 * [Week 02: Foundations of Network Security — Hybrid Encryption](./Week2/README.md)
 * [Week 03: Secure Authentication — Hashing, Salting & TOTP 2FA](./Week3/README.md)
 * [Week 04: Malicious Software — Detection, Simulation & Layered Countermeasures](./Week4/README.md)
-* [Week 05: Web Security — Automated Vulnerability Scanning with Wapiti](./Week5/README.md) 
+* [Week 05: Web Security — Automated Vulnerability Scanning with Wapiti](./Week5/README.md)
+* [Week 07: Penetration Testing — Reconnaissance & Scanning](./Week7/README.md)
