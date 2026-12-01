@@ -1,6 +1,7 @@
-Week 3
+**Week 3**
 
-Password Strength Analyzer and SHA-256 Hashing Demo
+**Password Strength Analyzer and SHA-256 Hashing Demo**
+
 This week's seminar demonstrates:
 
 Password strength analysis
@@ -9,7 +10,7 @@ Security recommendations
 SHA-256 hashing
 
 
-Files
+**Files** - 
 main.py
 password_checker.py
 hashing_demo.py
