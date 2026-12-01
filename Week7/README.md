@@ -1,25 +1,36 @@
-# Week 07: Penetration Testing — Reconnaissance, Port Scanning & Service Enumeration
+# Week 07: Penetration Testing - Reconnaissance & Scanning
 
-## 1. Lab Overview & Ethical Scope
-In this seminar, I implemented the initial reconnaissance and scanning phases of a structured penetration test using Python. All active scanning activities were strictly confined to `127.0.0.1` (`localhost`) in accordance with legal and ethical authorization boundaries.
+## Overview
+This lab covered basic reconnaissance and scanning techniques using Python, including DNS lookups, web server fingerprinting, and localhost port scanning.
 
-### Repository Files
-* **`whois_lookup.py`:** Performs passive DNS resolution (`socket.gethostbyname`) and queries public IP/WHOIS geolocation metadata (`Mojohost`, Detroit, US) with resilient API fallback handling.
-* **`black_box_recon.py`:** Simulates external black-box HTTP header fingerprinting via `HEAD` requests to inspect exposed web server banners (`Server`, `Content-Type`, `X-Powered-By`).
-* **`port_scanner.py`:** Implements a pure-Python TCP connect scanner (`socket.connect_ex`) targeting common ports on `127.0.0.1`.
-* **`nmap_scanner.py`:** Wraps Nmap 7.95 via `python-nmap` (`-sV`) to perform port scanning and service/version banner enumeration across `1-1024` on `127.0.0.1`.
+## Files
+- **`whois_lookup.py`**: Resolves domains and retrieves IP/geolocation information.
+- **`black_box_recon.py`**: Uses HTTP HEAD requests to inspect server headers.
+- **`port_scanner.py`**: Simple TCP port scanner for `127.0.0.1`.
+- **`nmap_scanner.py`**: Runs Nmap service/version detection on localhost.
 
----
-
-## 2. How to Run
+## How to Run
 ```bash
-# Install Python dependencies (requires Nmap 7.95+ installed on the host OS)
 pip install requests python-nmap
 
-# Phase 1: Passive & Black-Box Reconnaissance
 python whois_lookup.py
 python black_box_recon.py
-
-# Phase 2: Localhost Active Port Scanning & Service Enumeration
 python port_scanner.py
 python nmap_scanner.py
+Results
+Resolved python.com and gathered public IP information.
+
+Observed Cloudflare masking backend server details.
+
+Found open localhost ports:
+
+5000/tcp (AirPlay/ControlCenter)
+
+631/tcp (CUPS printing service)
+
+Key Takeaways
+Reverse proxies like Cloudflare help hide server details.
+
+Open local services should be reviewed to reduce attack surface.
+
+Scanning tools identify exposed services, but manual analysis is still important.
