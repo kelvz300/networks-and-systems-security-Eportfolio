@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Week 06: Binary Analysis & Symbolic Execution (Static Malware Triage)
 
 ## Overview
@@ -18,4 +17,3 @@ This seminar lab applies static binary analysis and early malware triage techniq
 * **Hashes & Avalanche Effect:** `Procmon.exe` produced MD5 `dcf6fa094db38da96926ca0399e80b63`, SHA1 `b668c2457efc276ba4e4e42ea6b7e17de335678a`, and SHA256 `92725ab527576eca667bd9284004a516f32fa6ac6550376b91bb7a54efbe0df8`. Appending a single byte changed the SHA256 digest completely (`a2253bd061150ddc48576a5b8a07a516afae77921e18edde8bf848a88af1cf95`).
 * **PE Structure & Imports:** Entry Point `0xaaa30`, Image Base `0x400000`, importing standard Windows libraries including `KERNEL32.dll`, `USER32.dll`, `ADVAPI32.dll`, `FLTLIB.DLL`, `WS2_32.dll`, and `ntdll.dll`.
 * **IOCs & YARA:** Matched `ContainsHTTP` / `Simple`; extracted URLs include legitimate Microsoft PKI/CRL and Sysinternals links, while raw IP regex matching captured embedded binary byte sequences (`2.0.0.0`, `6.0.0.0`)—showing why static string/regex IOCs require validation and why dynamic analysis or sandboxing is needed alongside static triage when binaries are packed or obfuscated.
-EOF
