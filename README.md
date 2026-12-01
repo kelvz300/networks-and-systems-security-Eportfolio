@@ -9,4 +9,5 @@ Weekly Portfolio Log
 * [Week 03: Secure Authentication — Hashing, Salting & TOTP 2FA](./Week3/README.md)
 * [Week 04: Malicious Software — Detection, Simulation & Layered Countermeasures](./Week4/README.md)
 * [Week 05: Web Security — Automated Vulnerability Scanning with Wapiti](./Week5/README.md)
+* [Week 06: Binary Analysis & Symbolic Execution (Static Malware Triage)](./Week6/README.md)
 * [Week 07: Penetration Testing — Reconnaissance & Scanning](./Week7/README.md)
