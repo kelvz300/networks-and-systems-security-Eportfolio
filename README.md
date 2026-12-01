@@ -3,4 +3,8 @@ Kelvin Fagbuyi - 33803589
 Goldsmith University London
 
 Weekly Portfolio Log
-[Week 01: Foundations of Computer Security & Career Readiness](./Week1/README.md)
+
+* [Week 01: Foundations of Computer Security & Career Readiness](./Week1/README.md)
+* [Week 02: Foundations of Network Security — Hybrid Encryption](./Week2/README.md)
+* [Week 03: Secure Authentication — Hashing, Salting & TOTP 2FA](./Week3/README.md)
+* [Week 04: Malicious Software — Detection, Simulation & Layered Countermeasures](./Week4/README.md)
