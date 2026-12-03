@@ -74,6 +74,4 @@ The signature scanner correctly identified suspicious code patterns within test 
 
 The simulation showed that a higher scan rate resulted in a significantly faster infection rate across the network. This highlights how worm propagation can accelerate rapidly when more hosts are scanned per cycle.
 
-### Reflection
 
-This lab helped me understand the relationship between malware behaviour and defensive security controls. By implementing the tools myself, I gained practical experience of file integrity monitoring, signature-based detection, network simulation and layered security. The exercise also showed that relying on a single security control is often insufficient, which is why defence-in-depth remains an important principle in cybersecurity.
