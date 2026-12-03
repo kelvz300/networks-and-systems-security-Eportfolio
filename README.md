@@ -1,6 +1,6 @@
 # Networks and Systems Security — E-Portfolio
-Kelvin Fagbuyi - 33803589
-Goldsmith University London
+# Kelvin Fagbuyi - 33803589
+# Goldsmith University London
 
 Weekly Portfolio Log
 
