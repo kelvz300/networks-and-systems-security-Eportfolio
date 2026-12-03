@@ -27,10 +27,3 @@ Found open localhost ports:
 5000/tcp (AirPlay/ControlCenter)
 
 631/tcp (CUPS printing service)
-
-Key Takeaways
-Reverse proxies like Cloudflare help hide server details.
-
-Open local services should be reviewed to reduce attack surface.
-
-Scanning tools identify exposed services, but manual analysis is still important.
