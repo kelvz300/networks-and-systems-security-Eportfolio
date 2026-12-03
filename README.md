@@ -2,6 +2,8 @@
 # Kelvin Fagbuyi - 33803589
 # Goldsmith University London
 
+- **GitHub Repository:** https://github.com/kelvz300/networks-and-systems-security-Eportfolio
+
 Weekly Portfolio Log
 
 * [Week 01: Foundations of Computer Security & Career Readiness](./Week1/README.md)
