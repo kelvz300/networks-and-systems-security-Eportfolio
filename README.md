@@ -12,4 +12,4 @@ Weekly Portfolio Log
 * [Week 06: Binary Analysis & Symbolic Execution (Static Malware Triage)](./Week6/README.md)
 * [Week 07: Penetration Testing — Reconnaissance & Scanning](./Week7/README.md)
 * [Week 08: Reverse Engineering (Seminar Quiz)](./Week8/Week8quiz.png)
-* [Week 9 - Generative AI Security](Week9/README.md)
+* [Week 09 - Generative AI Security](Week9/README.md)
