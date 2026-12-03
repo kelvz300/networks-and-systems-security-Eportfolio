@@ -28,16 +28,4 @@ In this lab, I implemented a hybrid encryption client-server protocol in Python 
 * **Client Output (`sender.py`):** Confirmed key encryption and TCP transmission (`Encrypted message sent!`).
 * **Server Output (`receiver.py`):** Accepted connection from `('127.0.0.1', 52313)`, unwrapped the RSA-encrypted AES key, and recovered the plaintext (`Decrypted message: Hello from the secure sender! This is confidential.`).
 
----
 
-## 3. Critical Security Evaluation & Weekly Reflection
-
-### Why Combine RSA and AES?
-Pure asymmetric encryption (RSA) solves the key-distribution problem without requiring a pre-shared secret, but it is computationally slow and constrained in payload length by its key size (2048 bits minus OAEP padding overhead). Pure symmetric encryption (AES-256) is fast and handles arbitrary payload lengths, but requires a secure way to share the secret key first. Combining RSA-OAEP (to protect a single-use 32-byte AES key) with AES-256 (to encrypt the actual data) mirrors how real-world transport protocols like TLS achieve both secure key exchange and high performance.
-
-### Security Limitations & Production Trade-Offs
-While this prototype achieves **Confidentiality** against passive eavesdropping, evaluating it against real-world threat models highlights four important security limitations:
-* **Lack of Integrity & Authenticity (No AEAD or Digital Signatures):** AES in `CFB` mode encrypts data without message authentication. An active man-in-the-middle (MitM) attacker could modify ciphertext bits in transit undetected, and the server has no cryptographic proof of the sender's identity. A production system would use Authenticated Encryption with Associated Data (**AES-GCM**) paired with digital signatures.
-* **Insecure Deserialization (`pickle.loads`):** Using Python's `pickle` module to deserialize raw network bytes introduces a critical Remote Code Execution (RCE) vulnerability if an untrusted client sends a malicious payload. Safer alternatives include explicit binary framing (`struct`) or JSON with Base64-encoded fields.
-* **Unauthenticated Key Distribution:** `sender.py` loads `public_key.pem` directly from disk without verifying ownership via X.509 certificates or a Public Key Infrastructure (PKI), leaving initial key distribution vulnerable to MitM key substitution.
-* **Secret Management Hygiene:** `private_key.pem` is generated with `NoEncryption()` for local testing and excluded from version control so private key material is never exposed in a public repository.
