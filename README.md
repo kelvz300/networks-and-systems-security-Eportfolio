@@ -15,3 +15,9 @@ Weekly Portfolio Log
 * [Week 07: Penetration Testing — Reconnaissance & Scanning](./Week7/README.md)
 * [Week 08: Reverse Engineering (Seminar Quiz)](./Week8/Week8quiz.png)
 * [Week 09 - Generative AI Security](Week9/README.md)
+
+---
+
+## Final Reflection
+
+[View Full Reflection (PDF)](./Reflection.pdf)
