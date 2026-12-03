@@ -11,4 +11,4 @@ Weekly Portfolio Log
 * [Week 05: Web Security — Automated Vulnerability Scanning with Wapiti](./Week5/README.md)
 * [Week 06: Binary Analysis & Symbolic Execution (Static Malware Triage)](./Week6/README.md)
 * [Week 07: Penetration Testing — Reconnaissance & Scanning](./Week7/README.md)
-* [Week 08: Reverse Engineering (Seminar Quiz)](./Week8/README.md)
+* [Week 08: Reverse Engineering (Seminar Quiz)](./Week8/Week8quiz.png)
